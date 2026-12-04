@@ -13,8 +13,8 @@
 <h2>Google 계정 데이터 사용</h2>
 <ul>
 <li>이 프로그램은 사용자의 동의를 받아 YouTube Data API에 접근합니다.</li>
-<li>요청하는 권한은 YouTube 동영상 업로드(<code>youtube.upload</code>) 하나뿐입니다. 사용자가 지정한 영상 파일을 사용자 본인의 채널에 올리고, 제목·설명·공개 설정을 지정하는 데에만 씁니다.</li>
-<li>채널의 다른 영상, 댓글, 구독자 등 다른 데이터는 읽거나 바꾸지 않습니다.</li>
+<li>요청하는 권한은 두 가지입니다. YouTube 동영상 업로드(<code>youtube.upload</code>)는 사용자가 지정한 영상 파일을 사용자 본인의 채널에 올리고, 제목·설명·공개 설정을 지정하는 데에만 씁니다. YouTube 계정 보기(<code>youtube.readonly</code>)는 로그인한 계정의 채널 이름과 ID를 확인해 올바른 채널에 올리는지 보여 주는 데에만 씁니다.</li>
+<li>채널의 다른 영상, 댓글, 구독자 등 다른 데이터는 읽거나 저장하지 않으며, 기존 내용을 바꾸지 않습니다.</li>
 </ul>
 <h2>저장과 공유</h2>
 <ul>
@@ -28,7 +28,7 @@
 <hr>
 <div lang="en">
 <h2>Privacy policy (English)</h2>
-<p>shorts-uploader is a personal tool used only by its owner on their own Mac. With the owner's consent it uses the YouTube Data API with the single scope <code>youtube.upload</code>, solely to upload video files the owner chooses to the owner's own channel and to set their title, description and privacy status. It does not read or change any other channel data. Tokens stay on the owner's Mac. Google user data is never sold, shared with third parties, or used for advertising. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>shorts-uploader is a personal tool used only by its owner on their own Mac. With the owner's consent it uses the YouTube Data API with two scopes: <code>youtube.upload</code>, solely to upload video files the owner chooses to the owner's own channel and to set their title, description and privacy status; and <code>youtube.readonly</code>, solely to read the signed-in account's channel name and ID so the owner can confirm the target channel. It does not read, store or change any other channel data. Tokens stay on the owner's Mac. Google user data is never sold, shared with third parties, or used for advertising. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 </div>
 </body>
 </html>
